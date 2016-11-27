@@ -4,8 +4,8 @@
 
 Developer skype: darks_v1rus
 
-### Спонсор проекта
+### Donate
 
 Иван Тугай
 
-Donate skype: skenpak
+Skype: skenpak
