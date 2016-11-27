@@ -8,4 +8,4 @@ Developer skype: darks_v1rus
 
 Иван Тугай
 
-Пожертвования на улучшения модуля skype: skenpak
+Donate skype: skenpak
