@@ -1,0 +1,1 @@
+[Magento connect](https://www.magentocommerce.com/magento-connect/nova-poshta-novaja-pochta-nova-poshta-2-0.html)
