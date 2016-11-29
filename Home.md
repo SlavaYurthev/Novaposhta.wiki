@@ -11,7 +11,8 @@
 * Печать ТТН и реестров
 
 ### Установка
-* Распаковать архив в корневую директорию CMS Magento или установить при помощи [Magento connect](https://www.magentocommerce.com/magento-connect/nova-poshta-novaja-pochta-nova-poshta-2-0.html)
+* Распаковать архив в корневую директорию CMS Magento или закачать его при помощи Magento connect.
+Так же можно установить при помощи [Magento community](https://www.magentocommerce.com/magento-connect/nova-poshta-novaja-pochta-nova-poshta-2-0.html)
 * Сохранить ключ доступа в `Система-Конфигурация-Методы доставки-Новая Почта` который можно получить в личном кабинете Новой почты.
 * Сохранить город отправителя
 * Сохранить склад отправителя
