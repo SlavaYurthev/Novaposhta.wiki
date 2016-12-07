@@ -28,3 +28,5 @@
 * Обновить любую страницу сайта
 * Удалить содержимое директории var/cache
 * Готово
+
+[**Release Notes**](https://github.com/SlavaYurthev/Novaposhta/wiki/Release-Notes)
